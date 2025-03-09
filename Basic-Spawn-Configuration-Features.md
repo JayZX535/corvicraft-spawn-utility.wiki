@@ -28,7 +28,7 @@ Similarly, there are several default biomes which have no spawns other than mons
    "spawn_set": "dark_only"
 }
 ```
-You can assign as many biomes as you want to a single spawn set. However, failing to provide a biome list will cause the entry to be skipped.
+You can assign as many biomes as you want to a single spawn set. However, failing to provide a biome list will cause the entry to be skipped.  Assigning a biome to multiple sets will cause the last loaded set to take effect.
 # Spawn Sets
 Spawn sets contain the actual list of weighted entries which should spawn in a given biome.  This may be very small or very large.  For example, the aforementioned spawn set `the_end` contains only a single entry for endermen:
 ```
