@@ -85,6 +85,7 @@ Lastly, the category of the spawn represents the cases in which the game attempt
 5. Water Creature
 6. Water Ambient
 7. Misc.
+
 Looking back at our endermen entry, this tells us that they are being spawned into the world as monsters- which is appropriate, as endermen will despawn when too far from the player.
 # Putting it all together
 Now that we've discussed how to assemble a spawn entry, let's view it in context of a set.  What if we want to add packs of zombies to the end?  Well, we might try setting our `the_end` spawn set to something like this.
